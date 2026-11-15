@@ -19,10 +19,11 @@ import {
   SiNetlify,
   SiHtml5,
   SiCss,
+  SiJsonwebtokens,
 } from "react-icons/si";
 import { FaJava } from "react-icons/fa6";
 import { VscVscode } from "react-icons/vsc";
-import { TbServer2 } from "react-icons/tb";
+import { TbServer2, TbShieldLock } from "react-icons/tb";
 
 interface TechIconProps {
   name: string;
@@ -118,6 +119,16 @@ export default function TechIcon({ name, className = "w-10 h-10" }: TechIconProp
   }
   if (normalized.includes("github") || normalized.includes("git")) {
     return <SiGithub className={`${className} text-white`} />;
+  }
+
+  // JWT
+  if (normalized.includes("jwt") || normalized.includes("json web token")) {
+    return <SiJsonwebtokens className={`${className} text-[#D63AFF]`} />;
+  }
+
+  // Better Auth / Auth
+  if (normalized.includes("better auth") || normalized.includes("auth")) {
+    return <TbShieldLock className={`${className} text-[#38BDF8]`} />;
   }
 
   // VS Code

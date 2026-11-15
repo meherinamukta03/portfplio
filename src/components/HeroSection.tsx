@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useState } from "react";
 import {
   FileDown,
+  FileText,
+  ExternalLink,
   Mail,
   ArrowRight,
   MapPin,
@@ -70,25 +72,34 @@ export default function HeroSection() {
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900/70 border border-slate-800">
                 <MapPin className="w-4 h-4 text-emerald-400" />
-                <span>Dhaka, Bangladesh</span>
+                <span>{profileData.location}</span>
               </span>
             </div>
 
             {/* Call to Actions (Resume & Projects) */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4 w-full sm:w-auto">
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-4 w-full sm:w-auto">
+              <Link
+                href="/resume"
+                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-xl font-semibold text-slate-950 bg-gradient-to-r from-cyan-400 via-teal-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-cyan-400 text-sm sm:text-base"
+                title="View Meherina's Resume"
+              >
+                <FileText className="w-5 h-5" />
+                <span>View Resume</span>
+              </Link>
+
               <a
-                href={profileData.resumeUrl}
+                href={profileData.resumeDownloadUrl}
                 download="Meherina_Mukta_Resume.pdf"
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-slate-950 bg-gradient-to-r from-cyan-400 via-teal-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-cyan-400 text-sm sm:text-base"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-medium text-slate-200 bg-slate-900/80 hover:bg-slate-800/90 border border-slate-700/80 hover:border-cyan-500/50 shadow-md transition-all transform hover:-translate-y-0.5 text-sm sm:text-base group"
                 title="Download Meherina's Resume PDF"
               >
-                <FileDown className="w-5 h-5" />
-                <span>Download Resume</span>
+                <FileDown className="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform" />
+                <span>Download PDF</span>
               </a>
 
               <Link
                 href="/#projects"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-medium text-slate-200 bg-slate-900/80 hover:bg-slate-800/90 border border-slate-700/80 hover:border-cyan-500/50 shadow-md transition-all transform hover:-translate-y-0.5 text-sm sm:text-base group"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-medium text-slate-200 bg-slate-900/80 hover:bg-slate-800/90 border border-slate-700/80 hover:border-cyan-500/50 shadow-md transition-all transform hover:-translate-y-0.5 text-sm sm:text-base group"
               >
                 <span>View Projects</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -96,7 +107,7 @@ export default function HeroSection() {
 
               <Link
                 href="/#contact"
-                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-medium text-cyan-400 hover:text-cyan-300 hover:bg-cyan-950/30 transition-colors text-sm sm:text-base"
+                className="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3.5 rounded-xl font-medium text-cyan-400 hover:text-cyan-300 hover:bg-cyan-950/30 transition-colors text-sm sm:text-base"
               >
                 <span>Get in Touch</span>
               </Link>

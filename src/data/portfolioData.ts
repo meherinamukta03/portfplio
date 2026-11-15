@@ -36,25 +36,33 @@ export interface ProjectItem {
 export interface EducationItem {
   degree: string;
   institution: string;
+  period?: string;
 }
 
 export const profileData = {
   name: "Meherina Mukta",
   designation: "Aspiring Full-Stack Web Developer",
   shortIntro:
-    "Passionate Computer Science and Engineering student at Green University of Bangladesh with a strong foundation in modern web technologies. Committed to crafting high-performance, user-friendly, and accessible full-stack applications with clean code and problem-solving grit.",
+    "Motivated CSE student passionate about full-stack web development. Eager to enhance my skills, gain practical experience, and build user-friendly web applications.",
   goal: "Become a professional Full-Stack Web Developer building scalable, real-world digital solutions that make an impact.",
-  educationShort: "CSE Student at Green University of Bangladesh, Bangladesh",
+  careerObjective:
+    "Motivated CSE student passionate about full-stack web development. Eager to enhance my skills, gain practical experience, and build user-friendly web applications.",
+  educationShort: "CSE Student at Green University of Bangladesh (2025 – Present)",
   interests: ["Programming", "Problem-Solving", "Gardening"],
+  languagesSpoken: ["Bangla", "English"],
   avatarUrl: "/images/banner.jpeg",
   bannerUrl: "/images/banner.jpeg",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "https://drive.google.com/file/d/1Qjh-crEix4lnkZhVpmp_U2Xm4oADcJ0L/view?usp=sharing",
+  resumeDownloadUrl: "/resume.pdf",
+  resumePageUrl: "/resume",
   email: "meherinamukta03@gmail.com",
-  location: "Dhaka, Bangladesh",
+  phone: "+880 1836501075",
+  location: "Cumilla, Bangladesh",
   socialLinks: {
     github: "https://github.com/meherinamukta03",
     linkedin: "https://www.linkedin.com/in/meherina-mukta/",
     email: "mailto:meherinamukta03@gmail.com",
+    phone: "tel:+8801836501075",
   },
 };
 
@@ -92,7 +100,19 @@ export const aboutData = {
 };
 
 export const skillsData: SkillItem[] = [
-  // 1. Languages (4): C, Java, JavaScript, SQL
+  // 1. Languages: JavaScript (ES6+), TypeScript, C, Java, SQL
+  {
+    name: "JavaScript (ES6+)",
+    category: "Languages",
+    status: "comfortable",
+    description: "ES6+, asynchronous programming, closures, DOM manipulation, and promises",
+  },
+  {
+    name: "TypeScript",
+    category: "Languages",
+    status: "comfortable",
+    description: "Static typing, generics, interfaces, strict compiler configuration, and typed components",
+  },
   {
     name: "C",
     category: "Languages",
@@ -106,30 +126,24 @@ export const skillsData: SkillItem[] = [
     description: "Core OOP principles, class hierarchies, and modular software design",
   },
   {
-    name: "JavaScript",
-    category: "Languages",
-    status: "comfortable",
-    description: "ES6+, asynchronous programming, closures, DOM manipulation, and promises",
-  },
-  {
     name: "SQL",
     category: "Languages",
     status: "comfortable",
     description: "Relational queries, table joins, indexes, and database schema design",
   },
 
-  // 2. Frontend (5): React.js, Next.js, Tailwind CSS, HTML5, CSS3
+  // 2. Frontend: HTML, CSS, React.js, Next.js, Tailwind CSS
+  {
+    name: "Next.js",
+    category: "Frontend",
+    status: "comfortable",
+    description: "App Router, server components, route handlers, and streaming SSR",
+  },
   {
     name: "React.js",
     category: "Frontend",
     status: "comfortable",
     description: "Hooks, functional components, reusable UI architecture, and state management",
-  },
-  {
-    name: "Next.js",
-    category: "Frontend",
-    status: "learning",
-    description: "App Router, server components, route handlers, and streaming SSR",
   },
   {
     name: "Tailwind CSS",
@@ -150,7 +164,7 @@ export const skillsData: SkillItem[] = [
     description: "Modern Flexbox, CSS Grid layouts, animations, and responsive utilities",
   },
 
-  // 3. Backend (3): Node.js, Express.js, MongoDB
+  // 3. Backend & Database: Node.js, Express.js, MongoDB
   {
     name: "Node.js",
     category: "Backend",
@@ -170,7 +184,7 @@ export const skillsData: SkillItem[] = [
     description: "NoSQL document collections, CRUD operations, and data aggregation",
   },
 
-  // 4. Databases (3): MongoDB, PostgreSQL, MySQL
+  // 4. Databases
   {
     name: "MongoDB",
     category: "Databases",
@@ -190,7 +204,7 @@ export const skillsData: SkillItem[] = [
     description: "Structured database tables, schemas, and normalized data storage",
   },
 
-  // 5. Hosting (2): Vercel, Netlify
+  // 5. Hosting
   {
     name: "Vercel",
     category: "Hosting",
@@ -204,7 +218,7 @@ export const skillsData: SkillItem[] = [
     description: "Frontend web hosting, atomic deploys, and continuous Git deployment",
   },
 
-  // 6. Tools (2): Git & GitHub, VS Code
+  // 6. Tools & Authentication: Git, GitHub, VS Code, Better Auth, JWT
   {
     name: "Git & GitHub",
     category: "Tools",
@@ -217,12 +231,25 @@ export const skillsData: SkillItem[] = [
     status: "comfortable",
     description: "Configured extensions, linting, debugging, and terminal productivity",
   },
+  {
+    name: "Better Auth",
+    category: "Tools",
+    status: "comfortable",
+    description: "Next-generation authentication, session management, and OAuth integrations",
+  },
+  {
+    name: "JWT",
+    category: "Tools",
+    status: "comfortable",
+    description: "JSON Web Tokens, stateless token-based authorization, and secure APIs",
+  },
 ];
 
 export const educationData: EducationItem[] = [
   {
-    degree: "Bachelor of Science in Computer Science & Engineering (CSE)",
-    institution: "Green University of Bangladesh (GUB)",
+    degree: "B.Sc. in Computer Science and Engineering",
+    institution: "Green University of Bangladesh",
+    period: "2025 – Present",
   },
 ];
 
@@ -245,6 +272,90 @@ export const experienceData = [
 ];
 
 export const projectsData: ProjectItem[] = [
+  {
+    id: "kindora",
+    slug: "kindora",
+    title: "Kindora",
+    tagline: "Volunteer Event Management Platform",
+    category: "Full-Stack Web Application",
+    image: "/projects/kindora.svg",
+    date: "2025 – Present",
+    role: "Full-Stack Developer",
+    shortDescription:
+      "A platform for discovering, creating, and joining volunteer events with location-based event discovery, attendee management, and Better Auth authentication.",
+    fullDescription:
+      "Kindora is a modern volunteer event management platform designed to connect passionate volunteers with impactful community causes. Built with Next.js, React, TypeScript, Express, and MongoDB, Kindora enables organizers to create and manage local volunteer drives, track participant registration, and coordinate initiatives. Volunteers can discover events based on location, register with email or Google authentication powered by Better Auth, and join hands for positive social change.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+    ],
+    liveUrl: "https://kindora-green.vercel.app/",
+    clientRepo: "https://github.com/meherinamukta03/kindora",
+    keyFeatures: [
+      "Location-based volunteer event discovery and category filtering",
+      "Event creation, publishing, and attendee capacity management",
+      "Interactive event joining workflow with instant confirmation status",
+      "Secure email and Google OAuth authentication powered by Better Auth",
+      "Responsive, accessible user interface styled with Tailwind CSS",
+    ],
+    challenges: [
+      "Implementing session management and role-based permissions with Better Auth across Next.js and backend services.",
+      "Designing location-based event queries and efficient database indexing in MongoDB.",
+      "Ensuring optimal user feedback and instant state reactivity when users join or leave volunteer initiatives.",
+    ],
+    futureImprovements: [
+      "Adding digital volunteer hour certificates and recognition badges for active participants.",
+      "Integrating real-time chat and discussion boards for registered event participants.",
+      "Implementing interactive maps (Mapbox/Leaflet) for visual neighborhood exploration.",
+    ],
+  },
+  {
+    id: "fitlog",
+    slug: "fitlog",
+    title: "FitLog",
+    tagline: "Workout Library & Fitness Routine Tracker",
+    category: "Health & Fitness Web Application",
+    image: "/projects/fitlog.png",
+    date: "2025",
+    role: "Frontend & Full-Stack Developer",
+    shortDescription:
+      "A web application for managing and tracking fitness activities. Explore workouts, queue up routines in Today's Plan, and log completed sets.",
+    fullDescription:
+      "FitLog is a responsive workout library and fitness tracking web application designed to train with intent and log every set. Users can seamlessly browse a curated collection of exercises, view target muscle groups, add workouts to 'Today\'s Plan', mark planned workouts as completed, and save custom workouts for later sessions.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "React Icons",
+      "React Hot Toast",
+    ],
+    liveUrl: "https://fit-log-assignment-6-omega.vercel.app/",
+    clientRepo: "https://github.com/meherinamukta03/fit-log-assignment-6",
+    keyFeatures: [
+      "Fitness activity management and responsive user interface",
+      "Curated workout library with target muscle group indicators and exercise details",
+      "Interactive 'Today\'s Plan' manager where users queue up daily exercises",
+      "Completed workout status toggle allowing users to mark finished sets",
+      "High-contrast dark mode interface built with DaisyUI and Tailwind CSS",
+    ],
+    challenges: [
+      "Managing reactive client state across multiple lists (Today's Plan, Saved Workouts, and Completed Workouts).",
+      "Designing a high-contrast dark theme with sharp visual typography optimized for gym screens.",
+      "Maintaining state persistence across user interactions while browsing exercises.",
+    ],
+    futureImprovements: [
+      "Adding user account authentication for persistent cross-device workout history storage.",
+      "Integrating weekly consistency heatmaps and automated caloric expenditure calculations.",
+      "Adding a rest-timer utility between sets with auditory or vibration notifications.",
+      "Allowing users to create, customize, and share their own custom exercise routines.",
+    ],
+  },
   {
     id: "bazardor",
     slug: "bazardor",
@@ -278,41 +389,6 @@ export const projectsData: ProjectItem[] = [
       "Adding SMS or WhatsApp daily price alert subscriptions for essential household staples.",
       "Implementing Progressive Web App (PWA) offline caching so shoppers can check saved rates in basement markets.",
       "Expanding coverage beyond Dhaka to major division and district markets across Bangladesh.",
-    ],
-  },
-  {
-    id: "fitlog",
-    slug: "fitlog",
-    title: "FitLog",
-    tagline: "Workout Library & Fitness Routine Tracker",
-    category: "Health & Fitness Web Application",
-    image: "/projects/fitlog.png",
-    date: "2025",
-    role: "Frontend & Full-Stack Developer",
-    shortDescription:
-      "A dark-themed workout library and daily fitness companion where users can explore workouts, view detailed exercise routines, add sessions to today's plan, and save favorites.",
-    fullDescription:
-      "FitLog is a responsive workout library web application designed to train with intent and log every set. Users can seamlessly browse a curated collection of exercises, view target muscle groups, add workouts to 'Today\'s Plan', mark planned workouts as completed, and save custom workouts for later sessions.",
-    technologies: ["React.js", "Next.js", "Tailwind CSS", "JavaScript"],
-    liveUrl: "https://fit-log-assignment-6-omega.vercel.app/",
-    clientRepo: "https://github.com/meherinamukta03/fit-log-assignment-6",
-    keyFeatures: [
-      "Curated workout library with target muscle group indicators and exercise details",
-      "Interactive 'Today\'s Plan' manager where users queue up daily exercises",
-      "Completed workout status toggle allowing users to mark finished sets",
-      "Saved workouts library for quick access to recurring workout routines",
-      "High-contrast dark mode interface built for distraction-free gym usage",
-    ],
-    challenges: [
-      "Managing reactive client state across multiple lists (Today's Plan, Saved Workouts, and Completed Workouts).",
-      "Designing a high-contrast dark theme with sharp visual typography optimized for gym screens.",
-      "Maintaining state persistence across user interactions while browsing exercises.",
-    ],
-    futureImprovements: [
-      "Adding user account authentication for persistent cross-device workout history storage.",
-      "Integrating weekly consistency heatmaps and automated caloric expenditure calculations.",
-      "Adding a rest-timer utility between sets with auditory or vibration notifications.",
-      "Allowing users to create, customize, and share their own custom exercise routines.",
     ],
   },
   {

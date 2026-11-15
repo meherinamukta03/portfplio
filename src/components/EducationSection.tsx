@@ -28,6 +28,10 @@ export default function EducationSection() {
             <h4 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent">
               Green University of Bangladesh (GUB)
             </h4>
+
+            <p className="text-xs sm:text-sm font-mono text-cyan-300/80 pt-1">
+              2025 – Present
+            </p>
           </div>
         </div>
 

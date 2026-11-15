@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, FileDown } from "lucide-react";
+import { Menu, X, FileDown, FileText, ExternalLink } from "lucide-react";
 import { profileData } from "@/data/portfolioData";
 
 const navLinks = [
@@ -106,15 +106,14 @@ export default function Navbar() {
 
         {/* Resume Button & Mobile Menu Toggle */}
         <div className="flex items-center gap-3">
-          <a
-            href={profileData.resumeUrl}
-            download="Meherina_Mukta_Resume.pdf"
+          <Link
+            href="/resume"
             className="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs md:text-sm font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-teal-500 hover:from-cyan-400 hover:to-teal-400 text-slate-950 shadow-md shadow-cyan-500/20 transition-all transform hover:-translate-y-0.5 active:translate-y-0"
-            title="Download Meherina Mukta's Resume"
+            title="View Meherina Mukta's Resume"
           >
-            <FileDown className="w-4 h-4" />
+            <FileText className="w-4 h-4" />
             <span>Resume</span>
-          </a>
+          </Link>
 
           {/* Mobile hamburger button */}
           <button
@@ -152,14 +151,22 @@ export default function Navbar() {
               );
             })}
             <div className="pt-3 mt-2 border-t border-slate-800 flex flex-col gap-2">
-              <a
-                href={profileData.resumeUrl}
-                download="Meherina_Mukta_Resume.pdf"
+              <Link
+                href="/resume"
                 onClick={handleLinkClick}
                 className="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-gradient-to-r from-cyan-500 to-teal-500 text-slate-950 shadow-md shadow-cyan-500/20"
               >
-                <FileDown className="w-4 h-4" />
-                <span>Download Resume</span>
+                <FileText className="w-4 h-4" />
+                <span>View Resume</span>
+              </Link>
+              <a
+                href={profileData.resumeDownloadUrl}
+                download="Meherina_Mukta_Resume.pdf"
+                onClick={handleLinkClick}
+                className="w-full flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white"
+              >
+                <FileDown className="w-4 h-4 text-cyan-400" />
+                <span>Download Resume PDF</span>
               </a>
             </div>
           </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail, ArrowUp } from "lucide-react";
+import { Mail, ArrowUp, ExternalLink } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 import { profileData } from "@/data/portfolioData";
 
@@ -104,6 +104,17 @@ export default function Footer() {
                 <Link href="/#contact" className="hover:text-cyan-400 transition-colors">
                   Contact Me
                 </Link>
+              </li>
+              <li>
+                <a
+                  href={profileData.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-cyan-400 transition-colors inline-flex items-center gap-1"
+                >
+                  <span>Resume (Drive)</span>
+                  <ExternalLink className="w-3 h-3 opacity-60" />
+                </a>
               </li>
             </ul>
           </div>

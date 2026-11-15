@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import {
   Mail,
   Send,
@@ -9,6 +10,9 @@ import {
   Check,
   AlertCircle,
   ExternalLink,
+  FileText,
+  Download,
+  Phone,
 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 import SectionHeading from "./SectionHeading";
@@ -23,12 +27,19 @@ export default function ContactSection() {
   });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copiedPhone, setCopiedPhone] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(profileData.email);
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2500);
+  };
+
+  const handleCopyPhone = () => {
+    navigator.clipboard.writeText(profileData.phone);
+    setCopiedPhone(true);
+    setTimeout(() => setCopiedPhone(false), 2500);
   };
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -105,6 +116,46 @@ export default function ContactSection() {
               </p>
             </div>
 
+            {/* 2. Phone Card */}
+            <div className="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 shadow-lg space-y-3 transition-all hover:border-cyan-500/50">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-xl bg-emerald-950 border border-emerald-800/60 flex items-center justify-center text-emerald-400">
+                  <Phone className="w-5 h-5" />
+                </div>
+                <button
+                  type="button"
+                  onClick={handleCopyPhone}
+                  className="inline-flex items-center gap-1.5 px-3 py-1 text-xs rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer"
+                  title="Copy phone number"
+                >
+                  {copiedPhone ? (
+                    <>
+                      <Check className="w-3.5 h-3.5 text-emerald-400" />
+                      <span className="text-emerald-300">Copied!</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="w-3.5 h-3.5" />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </button>
+              </div>
+
+              <div>
+                <p className="text-xs uppercase font-mono tracking-wider text-slate-400">Phone / WhatsApp</p>
+                <a
+                  href={`tel:${profileData.phone.replace(/\s+/g, '')}`}
+                  className="text-base sm:text-lg font-bold text-white hover:text-cyan-400 transition-colors font-mono"
+                >
+                  {profileData.phone}
+                </a>
+              </div>
+              <p className="text-xs text-slate-400">
+                Available for phone consultations, project inquiries, and WhatsApp messaging.
+              </p>
+            </div>
+
             {/* 2. LinkedIn Card */}
             <div className="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 shadow-lg space-y-3 transition-all hover:border-cyan-500/50">
               <div className="flex items-center justify-between">
@@ -166,6 +217,48 @@ export default function ContactSection() {
               </div>
               <p className="text-xs text-slate-400">
                 Explore my repositories, commit history, and code contributions.
+              </p>
+            </div>
+
+            {/* 4. Resume / CV Card */}
+            <div className="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 shadow-lg space-y-3 transition-all hover:border-cyan-500/50">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-xl bg-emerald-950 border border-emerald-800/60 flex items-center justify-center text-emerald-400">
+                  <FileText className="w-5 h-5" />
+                </div>
+                <div className="flex items-center gap-2">
+                  <a
+                    href={profileData.resumeDownloadUrl}
+                    download="Meherina_Mukta_Resume.pdf"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 text-xs rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
+                    title="Download Meherina Mukta's Resume PDF"
+                  >
+                    <Download className="w-3.5 h-3.5 text-cyan-400" />
+                    <span>PDF</span>
+                  </a>
+                  <a
+                    href={profileData.resumeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 text-xs rounded-lg bg-cyan-950/80 hover:bg-cyan-900/80 text-cyan-300 border border-cyan-800/50 font-semibold"
+                    title="View Meherina Mukta's Resume on Google Drive"
+                  >
+                    <span>View Drive</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+              <div>
+                <p className="text-xs uppercase font-mono tracking-wider text-slate-400">Resume / CV</p>
+                <Link
+                  href="/resume"
+                  className="text-base sm:text-lg font-bold text-white hover:text-cyan-400 transition-colors"
+                >
+                  Meherina Mukta &mdash; Resume
+                </Link>
+              </div>
+              <p className="text-xs text-slate-400">
+                View verified qualifications, academic credentials, and project experience.
               </p>
             </div>
 
