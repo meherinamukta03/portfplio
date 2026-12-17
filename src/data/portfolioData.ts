@@ -324,7 +324,7 @@ export const projectsData: ProjectItem[] = [
     title: "Kindora",
     tagline: "Volunteer Event Management Platform",
     category: "Full-Stack Web Application",
-    image: "/projects/kindora.svg",
+    image: "/projects/kindora.png",
     date: "2025 – Present",
     role: "Full-Stack Developer",
     shortDescription:
