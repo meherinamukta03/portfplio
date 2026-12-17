@@ -278,7 +278,7 @@ export const projectsData: ProjectItem[] = [
     title: "EasyRent",
     tagline: "Equipment Rental Marketplace Platform",
     category: "Full-Stack Web Application",
-    image: "/projects/easyrent.svg",
+    image: "/projects/easyrent.png",
     date: "2025 – 2026",
     role: "Full-Stack Developer",
     shortDescription:
