@@ -185,44 +185,106 @@ export default function ResumePage() {
         </div>
 
         {/* Structured Resume Content Summary */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Technical Skills Card */}
-          <div className="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-3">
+        <div className="space-y-6">
+          {/* Featured Projects on Resume */}
+          <div className="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
             <div className="flex items-center gap-2 text-cyan-400 font-semibold text-sm">
-              <Code2 className="w-4 h-4" />
-              <span>Technical Skills</span>
+              <FolderGit2 className="w-4 h-4" />
+              <span>Featured Projects</span>
             </div>
-            <div className="space-y-2 text-xs sm:text-sm text-slate-300">
-              <p><strong className="text-white">Languages:</strong> JavaScript (ES6+), TypeScript, C, Java</p>
-              <p><strong className="text-white">Frontend:</strong> HTML, CSS, React.js, Next.js, Tailwind CSS</p>
-              <p><strong className="text-white">Backend &amp; Database:</strong> Node.js, Express.js, MongoDB</p>
-              <p><strong className="text-white">Tools &amp; Authentication:</strong> Git, GitHub, VS Code, Better Auth, JWT</p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {projectsData.slice(0, 4).map((project) => (
+                <div
+                  key={project.id}
+                  className="p-4 rounded-xl bg-slate-950/80 border border-slate-800/90 space-y-2"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <h3 className="text-sm font-bold text-white">
+                        {project.title} – <span className="text-cyan-300 font-medium">{project.tagline}</span>
+                      </h3>
+                      <p className="text-[11px] font-mono text-slate-400 mt-0.5">{project.date}</p>
+                    </div>
+                  </div>
+                  <p className="text-xs text-slate-300 leading-relaxed line-clamp-2">
+                    {project.shortDescription}
+                  </p>
+                  <p className="text-[11px] text-slate-400">
+                    <strong className="text-slate-200">Tech:</strong> {project.technologies.join(", ")}
+                  </p>
+                  <div className="flex flex-wrap items-center gap-3 pt-1 text-xs font-medium">
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1"
+                    >
+                      <ExternalLink className="w-3 h-3" />
+                      <span>Live Website</span>
+                    </a>
+                    {project.clientRepo && (
+                      <a
+                        href={project.clientRepo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-300 hover:text-white inline-flex items-center gap-1"
+                      >
+                        <GithubIcon className="w-3 h-3" />
+                        <span>GitHub</span>
+                      </a>
+                    )}
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      className="text-teal-400 hover:text-teal-300 ml-auto"
+                    >
+                      Details →
+                    </Link>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
-          {/* Education & Languages Card */}
-          <div className="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
-            <div className="space-y-2">
-              <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
-                <GraduationCap className="w-4 h-4" />
-                <span>Education</span>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* Technical Skills Card */}
+            <div className="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-3">
+              <div className="flex items-center gap-2 text-cyan-400 font-semibold text-sm">
+                <Code2 className="w-4 h-4" />
+                <span>Technical Skills</span>
               </div>
-              <p className="text-sm font-bold text-white">
-                B.Sc. in Computer Science and Engineering
-              </p>
-              <p className="text-xs text-slate-400">
-                Green University of Bangladesh | 2025 – Present
-              </p>
+              <div className="space-y-2 text-xs sm:text-sm text-slate-300">
+                <p><strong className="text-white">Languages:</strong> JavaScript (ES6+), TypeScript, C, Java</p>
+                <p><strong className="text-white">Frontend:</strong> HTML, CSS, React.js, Next.js, Tailwind CSS, Framer Motion</p>
+                <p><strong className="text-white">Backend &amp; Database:</strong> Node.js, Express.js, MongoDB</p>
+                <p><strong className="text-white">Tools &amp; Integrations:</strong> Git, GitHub, VS Code, Better Auth, JWT, Stripe</p>
+              </div>
             </div>
 
-            <div className="pt-2 border-t border-slate-800/80 space-y-2">
-              <div className="flex items-center gap-2 text-teal-400 font-semibold text-sm">
-                <Languages className="w-4 h-4" />
-                <span>Languages</span>
+            {/* Education & Languages Card */}
+            <div className="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
+              <div className="space-y-2">
+                <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+                  <GraduationCap className="w-4 h-4" />
+                  <span>Education</span>
+                </div>
+                <p className="text-sm font-bold text-white">
+                  B.Sc. in Computer Science and Engineering
+                </p>
+                <p className="text-xs text-slate-400">
+                  Green University of Bangladesh | 2025 – Present
+                </p>
               </div>
-              <p className="text-xs sm:text-sm text-slate-300">
-                Bangla (Native) | English (Professional Working Proficiency)
-              </p>
+
+              <div className="pt-2 border-t border-slate-800/80 space-y-2">
+                <div className="flex items-center gap-2 text-teal-400 font-semibold text-sm">
+                  <Languages className="w-4 h-4" />
+                  <span>Languages</span>
+                </div>
+                <p className="text-xs sm:text-sm text-slate-300">
+                  Bangla (Native) | English (Professional Working Proficiency)
+                </p>
+              </div>
             </div>
           </div>
         </div>

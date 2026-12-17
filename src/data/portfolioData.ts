@@ -273,6 +273,52 @@ export const experienceData = [
 
 export const projectsData: ProjectItem[] = [
   {
+    id: "easyrent",
+    slug: "easyrent",
+    title: "EasyRent",
+    tagline: "Equipment Rental Marketplace Platform",
+    category: "Full-Stack Web Application",
+    image: "/projects/easyrent.svg",
+    date: "2025 – 2026",
+    role: "Full-Stack Developer",
+    shortDescription:
+      "A modern equipment rental marketplace connecting equipment owners with customers, featuring role-based dashboards, booking management, JWT/Better Auth security, and Stripe online payments.",
+    fullDescription:
+      "EasyRent is a modern equipment rental marketplace that connects equipment owners with customers. Customers can easily explore, search, filter, favorite, and book equipment for specific rental periods, while equipment owners can list gear, manage rental requests, and track business earnings. Built with Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion, Express.js, MongoDB, Better Auth, JWT, and Stripe Checkout, the platform delivers role-based dashboards for Customers, Owners, and Admins with end-to-end transaction tracking.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "JWT",
+      "Stripe",
+    ],
+    liveUrl: "https://easy-rent-ivory.vercel.app",
+    clientRepo: "https://github.com/meherinamukta03/EasyRent",
+    keyFeatures: [
+      "Email/password and Google authentication powered by Better Auth with JWT API verification",
+      "Role-Based Access Control (RBAC) with dedicated dashboards for Customers, Owners, and Admins",
+      "Equipment search by name or location with category, rental type, price, and availability filters",
+      "Date-based rental booking workflow with quantity selection, delivery details, and favorites",
+      "Secure online checkout and transaction tracking powered by Stripe Payment integration",
+      "Owner equipment CRUD, admin listing approval workflows, analytics, and dark/light theme toggle",
+    ],
+    challenges: [
+      "Coordinating Role-Based Access Control (RBAC) and JWT verification across protected Next.js routes and Express.js API endpoints.",
+      "Designing a reliable booking and Stripe Checkout payment flow that accurately records transaction status and rental availability.",
+      "Building three tailored dashboard experiences (Customer, Owner, Admin) with responsive layouts and smooth Framer Motion transitions.",
+    ],
+    futureImprovements: [
+      "Adding real-time in-app messaging between equipment owners and customers during active rentals.",
+      "Implementing automated calendar conflict detection and rental extension requests.",
+      "Integrating verified user reviews, equipment damage protection deposits, and downloadable PDF invoices.",
+    ],
+  },
+  {
     id: "kindora",
     slug: "kindora",
     title: "Kindora",
