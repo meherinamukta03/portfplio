@@ -34,7 +34,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs sm:text-sm text-slate-400 max-w-sm leading-relaxed">
-              Aspiring Full-Stack Web Developer &amp; CSE Student at Green University of Bangladesh. Dedicated to crafting elegant, high-impact web software.
+              Full-Stack Developer &amp; CSE Student at Green University of Bangladesh. Dedicated to crafting elegant, high-impact web software.
             </p>
 
             <div className="pt-2 flex items-center gap-3">

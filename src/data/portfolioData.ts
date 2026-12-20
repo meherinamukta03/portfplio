@@ -41,10 +41,10 @@ export interface EducationItem {
 
 export const profileData = {
   name: "Meherina Mukta",
-  designation: "Aspiring Full-Stack Web Developer",
+  designation: "Full-Stack Developer",
   shortIntro:
     "Motivated CSE student passionate about full-stack web development. Eager to enhance my skills, gain practical experience, and build user-friendly web applications.",
-  goal: "Become a professional Full-Stack Web Developer building scalable, real-world digital solutions that make an impact.",
+  goal: "Grow as a Full-Stack Developer building scalable, real-world digital solutions that make an impact.",
   careerObjective:
     "Motivated CSE student passionate about full-stack web development. Eager to enhance my skills, gain practical experience, and build user-friendly web applications.",
   educationShort: "CSE Student at Green University of Bangladesh (2025 – Present)",
@@ -96,7 +96,7 @@ export const aboutData = {
     { label: "Resilient Problem-Solver", detail: "View bugs and roadblocks as valuable opportunities to deepen engineering comprehension." },
   ],
   careerGoals:
-    "My immediate goal is to transition into an industry internship or junior full-stack developer role where I can contribute to mission-critical codebases, learn alongside seasoned engineers, and deliver user-centric solutions. Long-term, I aspire to grow into a versatile Senior Full-Stack Engineer and technical architect driving impactful digital products.",
+    "My immediate goal is to join a collaborative engineering team in an internship or junior full-stack developer role where I can contribute to production codebases, learn alongside seasoned engineers, and deliver user-centric solutions. Long-term, I aim to grow into a versatile Senior Full-Stack Engineer and technical architect driving impactful digital products.",
 };
 
 export const skillsData: SkillItem[] = [

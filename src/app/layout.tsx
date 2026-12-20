@@ -19,11 +19,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Meherina Mukta | Aspiring Full-Stack Web Developer",
+  title: "Meherina Mukta | Full-Stack Developer",
   description:
     "Personal Portfolio of Meherina Mukta — CSE student at Green University of Bangladesh, passionate about building responsive, modern, and performant full-stack web applications with Next.js, React, and Node.js.",
   keywords: [
     "Meherina Mukta",
+    "Full-Stack Developer",
     "Full-Stack Web Developer",
     "Next.js",
     "React",
@@ -36,9 +37,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Meherina Mukta" }],
   creator: "Meherina Mukta",
   openGraph: {
-    title: "Meherina Mukta | Aspiring Full-Stack Web Developer",
+    title: "Meherina Mukta | Full-Stack Developer",
     description:
-      "CSE student at Green University of Bangladesh and Aspiring Full-Stack Web Developer. Explore projects, technical skills, and academic achievements.",
+      "CSE student at Green University of Bangladesh and Full-Stack Developer. Explore projects, technical skills, and academic achievements.",
     type: "website",
     locale: "en_US",
   },

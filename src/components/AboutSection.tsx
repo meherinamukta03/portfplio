@@ -52,7 +52,7 @@ export default function AboutSection() {
                 <span>Career Goals</span>
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-white mb-2">
-                Aspiring Full-Stack Web Developer
+                Full-Stack Developer
               </h3>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                 {aboutData.careerGoals}

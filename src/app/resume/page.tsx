@@ -19,9 +19,9 @@ import { profileData, skillsData, educationData, projectsData } from "@/data/por
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 
 export const metadata: Metadata = {
-  title: "Resume | Meherina Mukta - Aspiring Full-Stack Web Developer",
+  title: "Resume | Meherina Mukta - Full-Stack Developer",
   description:
-    "View and download the professional resume of Meherina Mukta, Aspiring Full-Stack Web Developer & CSE Student at Green University of Bangladesh.",
+    "View and download the professional resume of Meherina Mukta, Full-Stack Developer & CSE Student at Green University of Bangladesh.",
 };
 
 export default function ResumePage() {

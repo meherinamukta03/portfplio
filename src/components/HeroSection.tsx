@@ -176,7 +176,7 @@ export default function HeroSection() {
                         <span className="text-3xl font-black text-slate-950 font-mono">MM</span>
                       </div>
                       <p className="font-bold text-white text-lg">{profileData.name}</p>
-                      <p className="text-xs text-cyan-400 mt-1 font-mono">Full-Stack Web Developer</p>
+                      <p className="text-xs text-cyan-400 mt-1 font-mono">Full-Stack Developer</p>
                     </div>
                   )}
 
@@ -195,7 +195,7 @@ export default function HeroSection() {
                 {/* Floating mini stats cards around frame */}
                 <div className="mt-4 grid grid-cols-2 gap-2 text-center">
                   <div className="p-2.5 rounded-xl bg-slate-950/70 border border-slate-800">
-                    <div className="text-lg font-bold text-cyan-400 font-mono">4+</div>
+                    <div className="text-lg font-bold text-cyan-400 font-mono">3+</div>
                     <div className="text-[11px] text-slate-400">Full-Stack Projects</div>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-950/70 border border-slate-800">

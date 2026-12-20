@@ -12,7 +12,7 @@ export default function ExperienceSection() {
           badge="Career Readiness"
           title="Practical Experience &amp;"
           highlight="Milestones"
-          description="As an aspiring developer, my practical engineering foundation is built on comprehensive university projects, self-directed applications, and modern full-stack workflows."
+          description="As a full-stack developer, my practical engineering foundation is built on comprehensive university projects, real-world web applications, and modern full-stack workflows."
         />
 
         <div className="max-w-4xl mx-auto space-y-6">
