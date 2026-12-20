@@ -52,7 +52,7 @@ export const profileData = {
   languagesSpoken: ["Bangla", "English"],
   avatarUrl: "/images/banner.jpeg",
   bannerUrl: "/images/banner.jpeg",
-  resumeUrl: "https://drive.google.com/file/d/1Qjh-crEix4lnkZhVpmp_U2Xm4oADcJ0L/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1QOSZQEY8XJ2r5-916XoMn81oulV7s8N5/view?usp=sharing",
   resumeDownloadUrl: "/resume.pdf",
   resumePageUrl: "/resume",
   email: "meherinamukta03@gmail.com",
